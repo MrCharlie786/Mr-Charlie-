@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rahul Mansuri - Portfolio</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header { background: #0077cc; color: white; padding: 20px; text-align: center; }
+    nav { background: #f4f4f4; padding: 10px; text-align: center; }
+    nav a { margin: 0 15px; text-decoration: none; color: #333; font-weight: bold; }
+    section { padding: 30px; }
+    footer { background: #333; color: white; text-align: center; padding: 10px; }
+    .card { background: #fafafa; padding: 20px; margin: 15px auto; border-radius: 8px; max-width: 700px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Rahul Mansuri</h1>
+    <p>Future Professor | Learner | Thinker</p>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <div class="card">
+      <h2>About Me</h2>
+      <p>Hello! I’m Rahul. I love learning, teaching, and sharing knowledge. My dream is to become a professor and inspire students through education.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="card">
+      <h2>Projects</h2>
+      <ul>
+        <li>Mathematics Teaching Resources</li>
+        <li>Competitive Exam Preparation</li>
+        <li>Personal Development Notes</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="card">
+      <h2>Contact</h2>
+      <p>Email: yourname@gmail.com</p>
+      <p>LinkedIn: <a href="https://linkedin.com" target="_blank">My Profile</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Rahul Mansuri. All rights reserved.</p>
+  </footer>
+</body>
+</html>
